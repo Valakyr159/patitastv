@@ -1,1 +1,0 @@
-import{Ab as s,Da as n,db as r,tb as a}from"./chunk-743KJOQ6.js";var o=class i{index=a(0,{alias:"ptvReveal",transform:e=>s(e,0)});static \u0275fac=function(t){return new(t||i)};static \u0275dir=n({type:i,selectors:[["","ptvReveal",""]],hostAttrs:[1,"reveal"],hostVars:2,hostBindings:function(t,d){t&2&&r("--i",d.index())},inputs:{index:[1,"ptvReveal","index"]}})};export{o as a};
