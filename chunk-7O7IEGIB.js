@@ -1,0 +1,1 @@
+import{I as r,ba as a,mb as o}from"./chunk-ZH6SMQBB.js";var d=class e{_tvId=a(null);_stream=a(null);tvId=this._tvId.asReadonly();stream=this._stream.asReadonly();on=o(()=>this._tvId()!==null);publish(n,t){this._tvId.set(n),this._stream.set(t)}static \u0275fac=function(t){return new(t||e)};static \u0275prov=r({token:e,factory:e.\u0275fac,providedIn:"root"})};export{d as a};
